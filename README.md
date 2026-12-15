@@ -1,6 +1,6 @@
-# Student A (Ava) Courseware
+# Student A Courseware
 
-Interactive English lessons for Ava (Grade 4). Hosted on GitHub Pages.
+Interactive English lessons for Student A (Grade 4). Hosted on GitHub Pages.
 
 ## Lessons
 
